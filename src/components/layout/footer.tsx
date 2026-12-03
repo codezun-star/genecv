@@ -45,7 +45,21 @@ export function Footer() {
 
         <div className="text-ink-muted flex flex-col gap-2 text-center text-xs md:border-line md:mt-10 md:flex-row md:items-center md:justify-between md:border-t md:pt-6 md:text-left md:text-sm">
           <p>
-            © {new Date().getFullYear()} {siteConfig.name}. Hecho por Codezun.
+            © {new Date().getFullYear()} {siteConfig.name}. Hecho por{" "}
+            {/*
+              Enlace a la marca madre: sin nofollow ni noreferrer, une este
+              subdominio a Codezun para los buscadores y la analítica de
+              codezun.com ve de dónde llega la visita.
+            */}
+            <a
+              href="https://codezun.com"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-primary underline underline-offset-2 transition-colors duration-150"
+            >
+              Codezun
+            </a>
+            .
           </p>
           <p>
             Tus datos se guardan solo en tu navegador. Sin registro, sin
